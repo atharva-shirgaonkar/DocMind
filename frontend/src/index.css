@@ -57,6 +57,12 @@ html.dark input,
 html.dark textarea,
 html.dark select {
   color-scheme: dark;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #77869b;
+}
 button,
 input {
   font: inherit;
