@@ -30,6 +30,12 @@ html.dark [class~="text-slate-700"] { color: #cbd5e1 !important; }
 html.dark [class~="text-slate-600"] { color: #b2bfd0 !important; }
 html.dark [class~="text-slate-500"] { color: #94a3b8 !important; }
 html.dark [class~="text-slate-400"] { color: #7c8ba1 !important; }
+
+html.dark [class~="border-slate-100"] { border-color: #263449 !important; }
+html.dark [class~="border-slate-200"] { border-color: #334155 !important; }
+html.dark [class~="border-slate-300"] { border-color: #475569 !important; }
+html.dark [class~="border-dashed"] { border-color: #475569 !important; }
+
 button,
 input {
   font: inherit;
