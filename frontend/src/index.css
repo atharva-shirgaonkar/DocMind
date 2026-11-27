@@ -26,6 +26,10 @@ html.dark [class~="bg-slate-950/40"] { background-color: rgb(2 6 23 / 72%) !impo
 
 html.dark [class~="text-slate-900"] { color: #f1f5f9 !important; }
 html.dark [class~="text-slate-800"] { color: #e2e8f0 !important; }
+html.dark [class~="text-slate-700"] { color: #cbd5e1 !important; }
+html.dark [class~="text-slate-600"] { color: #b2bfd0 !important; }
+html.dark [class~="text-slate-500"] { color: #94a3b8 !important; }
+html.dark [class~="text-slate-400"] { color: #7c8ba1 !important; }
 button,
 input {
   font: inherit;
