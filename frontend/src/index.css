@@ -42,6 +42,16 @@ html.dark [class~="text-indigo-700"] { color: #c7d2fe !important; }
 html.dark [class~="text-indigo-800"] { color: #c7d2fe !important; }
 html.dark [class~="text-indigo-900"] { color: #e0e7ff !important; }
 html.dark [class~="border-indigo-200"] { border-color: #454579 !important; }
+
+html.dark [class~="bg-green-50"] { background-color: #123329 !important; }
+html.dark [class~="text-green-800"] { color: #a7f3d0 !important; }
+html.dark [class~="bg-amber-50"] { background-color: #382b13 !important; }
+html.dark [class~="text-amber-800"], html.dark [class~="text-amber-900"] { color: #fde68a !important; }
+html.dark [class~="border-amber-200"] { border-color: #72531b !important; }
+html.dark [class~="bg-red-50"] { background-color: #3b1c27 !important; }
+html.dark [class~="text-red-700"] { color: #fecdd3 !important; }
+html.dark [class~="text-red-800"] { color: #fecdd3 !important; }
+html.dark [class~="border-red-200"] { border-color: #71313f !important; }
 button,
 input {
   font: inherit;
