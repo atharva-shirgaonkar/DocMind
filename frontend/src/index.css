@@ -52,6 +52,11 @@ html.dark [class~="bg-red-50"] { background-color: #3b1c27 !important; }
 html.dark [class~="text-red-700"] { color: #fecdd3 !important; }
 html.dark [class~="text-red-800"] { color: #fecdd3 !important; }
 html.dark [class~="border-red-200"] { border-color: #71313f !important; }
+
+html.dark input,
+html.dark textarea,
+html.dark select {
+  color-scheme: dark;
 button,
 input {
   font: inherit;
