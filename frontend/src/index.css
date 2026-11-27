@@ -63,6 +63,12 @@ html.dark input::placeholder,
 html.dark textarea::placeholder {
   color: #77869b;
 }
+
+html.dark [class~="shadow-sm"],
+html.dark [class~="shadow-lg"] {
+  --tw-shadow-color: rgb(0 0 0 / 24%);
+}
+
 button,
 input {
   font: inherit;
