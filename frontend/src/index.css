@@ -19,6 +19,10 @@ body {
 /* Dark slate surfaces for the existing Tailwind light palette. */
 html.dark body { background: #0b1220; color: #e2e8f0; }
 html.dark .bg-white { background-color: #111b2e !important; }
+html.dark [class~="bg-slate-50"] { background-color: #0b1220 !important; }
+html.dark [class~="bg-slate-100"] { background-color: #182337 !important; }
+html.dark [class~="bg-slate-200/70"] { background-color: rgb(51 65 85 / 55%) !important; }
+html.dark [class~="bg-slate-950/40"] { background-color: rgb(2 6 23 / 72%) !important; }
 button,
 input {
   font: inherit;
