@@ -5,7 +5,7 @@
 `FastAPI` · `PostgreSQL + pgvector` · `Celery` · `Redis` · `fastembed` · `Groq` · `Docker Compose`
 
 Live demo: **TODO — not deployed yet**
-
+hi
 ## What it does
 
 DocMind accepts PDF and DOCX uploads and processes them in a background Celery worker. It extracts text, splits it into chunks, creates local 384-dimensional embeddings, and stores the content and vectors in PostgreSQL with pgvector. Authenticated users can search their tenant’s documents or ask questions and receive answers with source citations. Tenant-scoped access controls apply to documents, search, answers, history, and usage metrics.
